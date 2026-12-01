@@ -738,6 +738,18 @@ VOLUMES = [
         "doc_no": "京建发〔2025〕533号 / 京建发〔2021〕201号",
         "effective_from": "2025-12-01 / 2022-01-01",
     },
+    {
+        "id": "bj2382",
+        "kind": "bj2382_quota",
+        "tag": "北京 DB11/T 2382—2024 · 消耗量标准全文",
+        "name": "北京市地方标准《建设工程施工消耗量标准》(DB11/T 2382—2024)",
+        "dir": "quota-extract-bj25",
+        "report": "北京DB11T2382建卷报告.md",
+        "pdf": "raw/db11t2382/DB11T2382-2024.pdf",
+        "region": "北京",
+        "doc_no": "北京市地方标准公告2024年标字第16号（总第356号）",
+        "effective_from": "2025-04-01",
+    },
 ]
 
 # 省份分区：全国库按 region 分组展示。辽宁卷 id 无 xj 前缀；新疆卷 id 以 xj 开头。
@@ -1054,6 +1066,64 @@ def render_bj(v, st):
 </div>"""
 
 
+def collect_bj2382(v):
+    """DB11/T 2382—2024 单册全文卷：子目 + 目录层 + 条文层 + 全页归类。"""
+    d = ROOT / v["dir"] / "out" / "db2382"
+    st = {"kind": "bj2382_quota", "book_name": v["name"], "pages": 4447,
+          "items": 0, "resources": 0, "chapters": 0, "books": 1,
+          "toc": 0, "desc": 0, "unclassified": 0, "issues": 0}
+    fp = d / "full.json"
+    if fp.exists():
+        doc = json.load(open(fp, encoding="utf-8"))
+        st["items"] = len(doc.get("items", []))
+        st["resources"] = sum(len(i.get("resources", [])) for i in doc.get("items", []))
+        st["pages"] = doc.get("pages", st["pages"])
+    tp = d / "toc.json"
+    if tp.exists():
+        st["toc"] = len(json.load(open(tp, encoding="utf-8"))["volumes"][0]["toc"])
+    dp = d / "desc_rules.json"
+    if dp.exists():
+        st["desc"] = len(json.load(open(dp, encoding="utf-8"))["volumes"][0]["rules"])
+    cp = d / "page_classes.json"
+    if cp.exists():
+        st["unclassified"] = sum(1 for c in json.load(open(cp, encoding="utf-8"))["classes"].values()
+                                 if c == "UNCLASSIFIED")
+    ip = d / "issues.json"
+    if ip.exists():
+        st["issues"] = len(json.load(open(ip, encoding="utf-8")))
+    sp = d / "gate_bj2382.json"
+    st["gate_ok"] = bool(sp.exists()) and json.load(open(sp, encoding="utf-8"))["pass"]
+    st["report_ok"] = bool(v.get("report")) and (ROOT / v["dir"] / v["report"]).exists()
+    return st
+
+
+def render_bj2382(v, st):
+    links = []
+    if st["report_ok"]:
+        links.append(f'<a class="lbtn" href="{v["dir"]}/{v["report"]}">建卷报告</a>')
+    links.append(f'<a class="lbtn ghost" href="{v["dir"]}/out/db2382/toc.json">目录层 JSON</a>')
+    links.append(f'<a class="lbtn ghost" href="{v["dir"]}/out/db2382/desc_rules.json">条文层 JSON</a>')
+    return f"""
+<div class="vcard">
+  <div class="vhead"><span class="vtitle">{v["tag"]}</span>
+    <span class="badge a">{st["pages"]} 页全文 · 100% 结构化</span></div>
+  <div class="vname">{st["book_name"]}</div>
+  <div class="ngrid">
+    <div class="num"><div class="n">{st["items"]}</div><div class="t">定额子目</div></div>
+    <div class="num"><div class="n">{st["resources"]}</div><div class="t">人材机明细</div></div>
+    <div class="num"><div class="n">{st["toc"]}</div><div class="t">目录行</div></div>
+    <div class="num"><div class="n">{st["desc"]}</div><div class="t">条文条</div></div>
+    <div class="num"><div class="n">{st["unclassified"]}</div><div class="t">未解释页</div></div>
+    <div class="num"><div class="n">{st["issues"]}</div><div class="t">留痕事项</div></div>
+  </div>
+  <div class="qrow">{chip('ok' if st['gate_ok'] else 'warn','九门门禁','PASS' if st['gate_ok'] else 'FAIL')}</div>
+  <div class="links">{''.join(links)}</div>
+  <div class="meta">依据 {v.get("doc_no","")}（{v.get("effective_from","")} 施行）｜
+  正文条文 + 附录 A~G 消耗量表 + 条文说明 + 目录层一体入库；量价分离、无基价；
+  子目编码、单位、消耗量照录原书，括号量与不适用格全部留痕 ｜ 目录 {v["dir"]}/out/db2382/</div>
+</div>"""
+
+
 def collect_bj(v):
     """北京三件套（量价分离）：概算 22 册（out/vol）+ 2021 预算建施 29 册 + 房修 15 册
     （out/vol21，summary/summary_repair）。数据源：各册 full.json（items/resources），
@@ -1235,6 +1305,8 @@ def collect_volume(v):
         return collect_gd18(v)
     if v["kind"] == "bj_quota":
         return collect_bj(v)
+    if v["kind"] == "bj2382_quota":
+        return collect_bj2382(v)
     return collect_table(v)
 
 
@@ -1658,7 +1730,8 @@ def main():
                    + sum(st["items"] for _, st in docx_vols)
                    + sum(st["items"] for _, st in md_vols)
                    + sum(st.get("items_total", st["items"]) for _, st in gd_vols)
-                   + sum(st["items"] for _, st in vols if st["kind"] == "bj_quota"))
+                   + sum(st["items"] for _, st in vols if st["kind"] == "bj_quota")
+                   + sum(st["items"] for _, st in vols if st["kind"] == "bj2382_quota"))
     jx = next(st for v, st in vols if v["id"] == "jxtb")
     ph = next(st for v, st in vols if v["id"] == "phb")
     registry = load_registry()
@@ -1717,6 +1790,7 @@ def main():
         _xj = [(v, st) for v, st in rvols if st["kind"] == "xj_quota"]
         _gd = [(v, st) for v, st in rvols if st["kind"] == "gd_quota"]
         _bj = [(v, st) for v, st in rvols if st["kind"] == "bj_quota"]
+        _bj2 = [(v, st) for v, st in rvols if st["kind"] == "bj2382_quota"]
         _s = ""
         if _q:
             _s += ("<h2>定额卷（章节树前端）</h2>"
@@ -1742,6 +1816,9 @@ def main():
         if _bj:
             _s += ("<h2>消耗量标准（量价分离 · 概算+预算三件套）</h2>"
                    f"<div class='vgrid'>{''.join(render_bj(v, st) for v, st in _bj)}</div>")
+        if _bj2:
+            _s += ("<h2>地方标准全文卷（DB11/T 2382—2024）</h2>"
+                   f"<div class='vgrid'>{''.join(render_bj2382(v, st) for v, st in _bj2)}</div>")
         return _s
 
     region_html = ""
@@ -1861,6 +1938,9 @@ def main():
         elif st["kind"] == "bj_quota":
             print(f"  {v['tag']}: books={st['books']} items={st['items']} "
                   f"res={st['resources']} overlay={st['overlay']}")
+        elif st["kind"] == "bj2382_quota":
+            print(f"  {v['tag']}: items={st['items']} res={st['resources']} "
+                  f"toc={st['toc']} desc={st['desc']} gate={st['gate_ok']}")
         else:
             print(f"  {v['tag']}: rows={st['rows']} pdf={st['pdf_pages']}")
 
