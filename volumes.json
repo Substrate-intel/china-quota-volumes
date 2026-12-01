@@ -529,8 +529,8 @@
      "label": "北京·01 房屋建筑与装饰工程预算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j01.db",
-     "sha256": "cb86e57739fc55298fe48ba322a4d283b6325a81a29e265da59b4b88eb6c774d",
-     "bytes": 970752,
+     "sha256": "daceb530dcc580925c07aad99d685e87cdfafa24b0b73788cee76377fbdc1175",
+     "bytes": 1302528,
      "items": 1963
     },
     {
@@ -539,8 +539,8 @@
      "label": "北京·02 仿古建筑工程预算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j02.db",
-     "sha256": "3cea5c89d811e8ec9c8d63cb613444c703d5a4436e1a7f1f15f7ae2c2a8d3384",
-     "bytes": 679936,
+     "sha256": "65e725be34f70f288195127407a7fd9ad3e11770de513c1790336ed454158e1d",
+     "bytes": 917504,
      "items": 1291
     },
     {
@@ -549,8 +549,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第一册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j03.db",
-     "sha256": "fb406fb0909ebbdccc1d1733b88f99d6ce098b4fd65684090b9b3407bc53e17a",
-     "bytes": 929792,
+     "sha256": "4ed908eb91e5e64f39ce6895e4366778e8bb14b9fc2c2bf414b4276dfe1f136e",
+     "bytes": 1077248,
      "items": 779
     },
     {
@@ -559,8 +559,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第七册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j04.db",
-     "sha256": "73609201ad0d30019ae546b959f823d0ae5cc16ac640de31b1547df387de8dfc",
-     "bytes": 516096,
+     "sha256": "1c86c968447f18df6c574e845564b95f18008d50acf3ce015a23392f8b41d840",
+     "bytes": 643072,
      "items": 632
     },
     {
@@ -569,8 +569,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第三册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j05.db",
-     "sha256": "3abdbc9a80c79dd08618f116c381da142002708691d473bfacc937eb9fbc040a",
-     "bytes": 1372160,
+     "sha256": "5271c029825571cb399f671b3ea7a7c97bacde66205804eddc5c1659ae02f6c7",
+     "bytes": 1544192,
      "items": 1372
     },
     {
@@ -579,8 +579,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第九册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j06.db",
-     "sha256": "5be3f85bdf701316d2a2061fd005c231e65a78ca3c4869a1dc525ef75cd5f044",
-     "bytes": 200704,
+     "sha256": "ddfd176d7cddcaba8c0ad3072ff08db61b578fb7292c43290a7d8501cf88da55",
+     "bytes": 294912,
      "items": 245
     },
     {
@@ -589,8 +589,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第二册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j07.db",
-     "sha256": "6af110ed06b88444df4cb1c376ac853f538e2a3ed7063c5d3fb6641bb303efcd",
-     "bytes": 442368,
+     "sha256": "3a124ad3c46ca541b41b937b2c6e93bb91980734d7452488ae5c8e03b0e8110f",
+     "bytes": 618496,
      "items": 297
     },
     {
@@ -599,8 +599,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第五册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j08.db",
-     "sha256": "a9f3a6f689ba6cff7afdda764f926dd807d6d0330ea7ea0bd67f9ded718de291",
-     "bytes": 634880,
+     "sha256": "96f9e627f371a0d25d5da63158431ceffab60e0ff990384df90e84824d85e1d8",
+     "bytes": 741376,
      "items": 996
     },
     {
@@ -609,8 +609,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第八册 上册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j09.db",
-     "sha256": "74f359a2612cdf81794d663d2e92049410c72bfb9a4d15e0108c92ae60c242c3",
-     "bytes": 1896448,
+     "sha256": "331ba001bf8d9ff6f12766188d4633bb4081d5a07d08d7b883cdd1a3c097cb9a",
+     "bytes": 2031616,
      "items": 1666
     },
     {
@@ -619,8 +619,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第八册 下册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j10.db",
-     "sha256": "0be35014ab8040b59404e84a309046c4350b45496fb50ce7cef0a730328e9136",
-     "bytes": 1077248,
+     "sha256": "93ee86cb5aff1f9a8f9d2ebaa05905587c16004e096861e5be13cf2c95104e5e",
+     "bytes": 1167360,
      "items": 1026
     },
     {
@@ -629,8 +629,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第六册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j11.db",
-     "sha256": "484aa8627f1c24daa76f06a14444804f885f358bcad1d1a4d8f2b35f17bcb69b",
-     "bytes": 614400,
+     "sha256": "7884e3092ce79383a0bc859d5d0db62e54c0a55679bbd7a91caf189ea511c566",
+     "bytes": 774144,
      "items": 784
     },
     {
@@ -639,8 +639,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第十一册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j12.db",
-     "sha256": "e0a7336b8dd9e7d88742da7cf9cb1c95f3fd173e6603208d0115a637764b4c20",
-     "bytes": 266240,
+     "sha256": "6b3fd2ae6bca3bce7a2c4dd477dbc9a241c77691fe15bd7b27b92b235faa883f",
+     "bytes": 356352,
      "items": 524
     },
     {
@@ -649,8 +649,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第十二册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j13.db",
-     "sha256": "c9727969016a698f11572b5a82b35813a619ca79f63915761eb4a0a5ad6ccd2a",
-     "bytes": 495616,
+     "sha256": "4364c815846c1c8c28de7b839b7b8d21daedbd3a8ed5cc37cbb3b6e3faa103ba",
+     "bytes": 598016,
      "items": 901
     },
     {
@@ -659,8 +659,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第十册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j14.db",
-     "sha256": "3951e77ed0e02760ce2ff2ecf3716e07eeac537bdb9cfe46e1fb79d58e230541",
-     "bytes": 1101824,
+     "sha256": "001f3fa033bff0cd9170673628fcc4e7de98502fa31d535197c843ac266823a1",
+     "bytes": 1380352,
      "items": 1124
     },
     {
@@ -669,8 +669,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第四册 上册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j15.db",
-     "sha256": "fc2e5166b64adfa8f873f11b35f2ac1e1a0f71e1a46f354ceeac42cf019f4c75",
-     "bytes": 868352,
+     "sha256": "11f328a7b222517710c3255725665e2cd398815614ae2f3d8e400ce32cbde89f",
+     "bytes": 1003520,
      "items": 970
     },
     {
@@ -679,8 +679,8 @@
      "label": "北京·03 通用安装工程预算消耗量标准  第四册 下册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j16.db",
-     "sha256": "fb38c6ef762c15b82edd76b376d21dcc58aac2dab82be09178eda61356f1eb74",
-     "bytes": 888832,
+     "sha256": "addbd168a543937274a36036c942a97cc766b24bb21b34556452c956ddfc33fb",
+     "bytes": 1007616,
      "items": 980
     },
     {
@@ -689,8 +689,8 @@
      "label": "北京·04 市政工程预算消耗量标准  第一~三册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j17.db",
-     "sha256": "1583cb876de4400fc36d0165491a36c180e88a484dab058bf7db21b035baf934",
-     "bytes": 286720,
+     "sha256": "838eccc1fbc7ab73f7a60df225e28998c18a4db18a8571e0c67ee812379edfb7",
+     "bytes": 454656,
      "items": 307
     },
     {
@@ -699,8 +699,8 @@
      "label": "北京·04 市政工程预算消耗量标准  第五册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j18.db",
-     "sha256": "26a7d773365252eb8ef7a69bd1fce40de616b7add34a82fe1c9bb7f566f93187",
-     "bytes": 634880,
+     "sha256": "fb9951bb5472d413ecb2dcbd63f4782b076e9c1d6bf7ecc0568b4ef0db297613",
+     "bytes": 745472,
      "items": 614
     },
     {
@@ -709,8 +709,8 @@
      "label": "北京·04 市政工程预算消耗量标准  第四册 上册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j19.db",
-     "sha256": "3c770a61008625b20088a1f80df3e546d85f78b36beb3533ead37f01e87f9949",
-     "bytes": 1675264,
+     "sha256": "935a727f117fb93f2cff8d159609c98d601c7d6f5394d5980920437518969ca7",
+     "bytes": 1789952,
      "items": 1453
     },
     {
@@ -719,8 +719,8 @@
      "label": "北京·04 市政工程预算消耗量标准  第四册 下册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j20.db",
-     "sha256": "7d0d3169c03da766fc61aedd05b1cb30ec3f761df0e62931d2307be2c4e5f8bc",
-     "bytes": 1228800,
+     "sha256": "508d41e08fa283663731e7cc928dcb6a2be62da3d513360c695f6ed6cf797dab",
+     "bytes": 1314816,
      "items": 1136
     },
     {
@@ -729,8 +729,8 @@
      "label": "北京·05 园林绿化工程预算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j21.db",
-     "sha256": "a8ad9f1e8c2153c09e92e11cbc301c6681097e0b8ac7a7ca98e6fda045982988",
-     "bytes": 512000,
+     "sha256": "fd50f78105c05b854946c9b740792b8d922819beab084f067d944f48fe3d8673",
+     "bytes": 716800,
      "items": 1026
     },
     {
@@ -739,8 +739,8 @@
      "label": "北京·06 构筑物工程预算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j22.db",
-     "sha256": "9986354154d3ea31787a5921588337a94b2f0db72cc645606bed1cb47121253d",
-     "bytes": 925696,
+     "sha256": "b677283597c768e2bced4181fc557299facf097dc0db77dcf09e791af5a9dedf",
+     "bytes": 1011712,
      "items": 515
     },
     {
@@ -749,8 +749,8 @@
      "label": "北京·07 城市轨道交通工程预算消耗量标准 第一册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j23.db",
-     "sha256": "1ea61a4052a6b7db96703f7b7e562bcff5bee7b1b84ed65f2bd3b32675d9d385",
-     "bytes": 552960,
+     "sha256": "01a805c9e394147c93107a633408d05ff799e99ce1abad53b618a0d93fa35330",
+     "bytes": 741376,
      "items": 767
     },
     {
@@ -759,8 +759,8 @@
      "label": "北京·07 城市轨道交通工程预算消耗量标准 第七册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j24.db",
-     "sha256": "7664c9647f09850394d63d9af8e05c9bc9c6731692237c1c6335405bc10de21f",
-     "bytes": 274432,
+     "sha256": "b4b5af5bd1efd555f264999c3294896583b4146aaac630a546858784938a615d",
+     "bytes": 360448,
      "items": 225
     },
     {
@@ -769,8 +769,8 @@
      "label": "北京·07 城市轨道交通工程预算消耗量标准 第三册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j25.db",
-     "sha256": "6f8027fcfbc7b2cc4c40bacf1bd690bdeff008d4d73723260d73cd33db5d5a57",
-     "bytes": 307200,
+     "sha256": "5a6ccaf95453b2b0aa6d3a497eab366a0cfcc8e6fa3baf0d22f7c87837ec205e",
+     "bytes": 417792,
      "items": 429
     },
     {
@@ -779,8 +779,8 @@
      "label": "北京·07 城市轨道交通工程预算消耗量标准 第二册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j26.db",
-     "sha256": "56baaf6de1332fe446470e94c0096544e23dffa40a6f33fff087ed4db104fffb",
-     "bytes": 278528,
+     "sha256": "46b4452951aee65d0b0b46b9a80802777705b1ea8a16845b56b7b6205f60fadf",
+     "bytes": 389120,
      "items": 292
     },
     {
@@ -789,8 +789,8 @@
      "label": "北京·07 城市轨道交通工程预算消耗量标准 第五册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j27.db",
-     "sha256": "edfc46012e5425d42067553c7f1c67b40132d4564d00400368b43092fed40fa3",
-     "bytes": 569344,
+     "sha256": "2c02b5fc2c9b124f64d084b52e0a879b1abd1ed891bfb77eeae826a5048f4fc4",
+     "bytes": 684032,
      "items": 630
     },
     {
@@ -799,8 +799,8 @@
      "label": "北京·07 城市轨道交通工程预算消耗量标准 第六册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j28.db",
-     "sha256": "163612d2f53fe3217ae1e343c723ba5a6cea9b90f737894510fe6301a5ca0165",
-     "bytes": 352256,
+     "sha256": "1107254801723a134fb5bb7ac18aecd832be06945ba61583201c3c3a7fada557",
+     "bytes": 446464,
      "items": 561
     },
     {
@@ -809,8 +809,8 @@
      "label": "北京·07 城市轨道交通工程预算消耗量标准 第四册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21j29.db",
-     "sha256": "c385a8451c109b30b8e435b2cdaf9c380209dbbf07413addb5d988e0270be570",
-     "bytes": 233472,
+     "sha256": "9bf2ebafdd002b88de64dd1dc322356cffdd4c5dd27a2497093fb2599813a2e1",
+     "bytes": 319488,
      "items": 265
     },
     {
@@ -819,8 +819,8 @@
      "label": "北京·01 土建工程预算消耗量标准  第一册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x01.db",
-     "sha256": "d5b904a779e5ffe27ff72cedd453b7829094e03e0e27a5254c59e77dc8049fbb",
-     "bytes": 483328,
+     "sha256": "90ca2cb94217e1f38c6e567f531bb9093dc71fc0311069cde67887ca7e85a8d7",
+     "bytes": 643072,
      "items": 985
     },
     {
@@ -829,8 +829,8 @@
      "label": "北京·01 土建工程预算消耗量标准  第二册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x02.db",
-     "sha256": "6c13f3ee6c0f70f66483c759c36a8fd81a223352d73acb56f049395c4920ee81",
-     "bytes": 589824,
+     "sha256": "e858e8d7145fe185101034cc71541441ea843ec7da6a4cbda8aa893dce98b1d0",
+     "bytes": 749568,
      "items": 1232
     },
     {
@@ -839,8 +839,8 @@
      "label": "北京·02 古建筑工程预算消耗量标准 上册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x03.db",
-     "sha256": "0eec76b492a9bce4cccb7da5cbe832f249d444b812ce8186e05b5a9f2859a2bf",
-     "bytes": 913408,
+     "sha256": "f22ef72b7cd8e770ab51af85fef221429f0094bdc260451fe1e0b640df86e32d",
+     "bytes": 1056768,
      "items": 1647
     },
     {
@@ -849,8 +849,8 @@
      "label": "北京·02 古建筑工程预算消耗量标准 下册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x04.db",
-     "sha256": "edbba77729d08265c6f016d31cc6e9475d32909b89f6ea391e7e768bb780d3e2",
-     "bytes": 1064960,
+     "sha256": "5c64a4ae35498385bee04c0986eedea73897123ee18e016671f3c659a4bab607",
+     "bytes": 1200128,
      "items": 1327
     },
     {
@@ -859,8 +859,8 @@
      "label": "北京·02 古建筑工程预算消耗量标准 中册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x05.db",
-     "sha256": "4b15bca48401c1b88836700d1129ac603cd548431b854754e795ae2fde2ec98a",
-     "bytes": 892928,
+     "sha256": "0cd664ee5276b0a68d69b75a216411eb29fe903e9553b19182d0da708ba8cdd7",
+     "bytes": 995328,
      "items": 2049
     },
     {
@@ -869,8 +869,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第一册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x06.db",
-     "sha256": "93a58551cb0f8f3342e879f909dabfdffbeb08d236d028b6efedbb913384de25",
-     "bytes": 417792,
+     "sha256": "0a2fd196fe15b962d0d762682df255fdc507e72f9051a57a69a5381a3e8afba3",
+     "bytes": 487424,
      "items": 626
     },
     {
@@ -879,8 +879,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第七册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x07.db",
-     "sha256": "02abe1bda036e02c64bc02f318c02fc15dc8fde5184f9bc7ee971767352fbb58",
-     "bytes": 425984,
+     "sha256": "44ff14d33245bfc784fc127ae3b7ed0d2f8f81fca11c9a1c1457e4066fd73fa9",
+     "bytes": 536576,
      "items": 682
     },
     {
@@ -889,8 +889,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第三册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x08.db",
-     "sha256": "2faca3ea276ebb10c38681f874672d68da0ab0b9ecee586be826af238f012e25",
-     "bytes": 135168,
+     "sha256": "8a51dd3aad67e82d6734879fc91aa48c0ac762372d5826d7a0c4f008fd520be8",
+     "bytes": 192512,
      "items": 124
     },
     {
@@ -899,8 +899,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第九册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x09.db",
-     "sha256": "5afac3e7946d94e1164e77c23f412a68a0d2bb639d7515c3fe757f5e3105a872",
-     "bytes": 106496,
+     "sha256": "09b5cbfd22daf3490fb72d070a840f205f1e68fe701ea26ca3f7b71579ceec55",
+     "bytes": 167936,
      "items": 133
     },
     {
@@ -909,8 +909,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第二册 上册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x10.db",
-     "sha256": "d61332435c4a2a66eabe1ad9d5ae1cfc4bf1308613821eb97b58538af9b69cc8",
-     "bytes": 745472,
+     "sha256": "709eee64451b6c8a912f2bd6b9faf59832201370124c99f3e021b2f21c3e91ed",
+     "bytes": 860160,
      "items": 1033
     },
     {
@@ -919,8 +919,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第二册 下册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x11.db",
-     "sha256": "bea678b702d7ca3a4ffba97640e283889daaa13e15a1562547fc22203588dcfc",
-     "bytes": 569344,
+     "sha256": "e43345f683574bb6e59f5d8e4741565d989737eab40dcf0071765620de8f9aad",
+     "bytes": 675840,
      "items": 798
     },
     {
@@ -929,8 +929,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第五册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x12.db",
-     "sha256": "10cbc0f7d81c04cdeaf50802d0f916fadce86ffbe4bf7a813a5f42ebee806eb6",
-     "bytes": 172032,
+     "sha256": "c59e43d0314d0293ab0fea3f0ec965d30c7e74490ad1d83456673549756e042c",
+     "bytes": 266240,
      "items": 220
     },
     {
@@ -939,8 +939,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第八册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x13.db",
-     "sha256": "d932567398bba5d971e1208358102211ac5b51f27ebcec67ff44e80bf1752572",
-     "bytes": 483328,
+     "sha256": "18ce376b25173962739531584f793914b71bbcd47bbaf6463e46017299c941a0",
+     "bytes": 573440,
      "items": 747
     },
     {
@@ -949,8 +949,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第六册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x14.db",
-     "sha256": "44b5c02ac19df3f1523786cc46ed247071cbf44d5284306661e94a7cf6027a82",
-     "bytes": 802816,
+     "sha256": "355c3a6384d9c0df7213cf32b6b6bfa4c8236377dd63da85a7ce1c23879c3357",
+     "bytes": 983040,
      "items": 873
     },
     {
@@ -959,8 +959,8 @@
      "label": "北京·03 安装工程预算消耗量标准  第四册",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj21x15.db",
-     "sha256": "15133a5205b25c702fb24444ff80a827279e43b60b845899756351f5731dce82",
-     "bytes": 172032,
+     "sha256": "6edc6bdac22812e79a09e4ac3444576ce23d6a7f6ded8822a5a32e989f0b6711",
+     "bytes": 266240,
      "items": 120
     },
     {
@@ -969,8 +969,8 @@
      "label": "北京·01房建概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g01.db",
-     "sha256": "13bb706c7b106f524e98b163a59d3365e42ccd0760518821ca74fd8af62771fd",
-     "bytes": 1097728,
+     "sha256": "9ea7dbb4aaf5c0018abd821c9d14195901fb56d9d6d0631a3b241e81f14849b0",
+     "bytes": 1368064,
      "items": 1703
     },
     {
@@ -979,8 +979,8 @@
      "label": "北京·02仿古概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g02.db",
-     "sha256": "5d5e02d2519681baa3ff0cfb9b207a488881e6cec45e1ab03ffcb18e652ee9bb",
-     "bytes": 380928,
+     "sha256": "0b9c0e7c2c99b815460bb52763a68c0c7144a7db0a8556e2a25a2c4fe6069633",
+     "bytes": 544768,
      "items": 612
     },
     {
@@ -989,8 +989,8 @@
      "label": "北京·03安装第一册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g03.db",
-     "sha256": "156a3b0bcbfa9403ad2e5440b1aa77664676d2e46636b1965bf441222c2bdfe2",
-     "bytes": 1417216,
+     "sha256": "8a62b79429f0bff990bb76c635a480a63870dd2cdc1ab9a20446591ee8aa9143",
+     "bytes": 1605632,
      "items": 1206
     },
     {
@@ -999,8 +999,8 @@
      "label": "北京·03安装第三册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g04.db",
-     "sha256": "12d2bf9a8c3b5c975ff352502597171a3ffbf1ee7b78337b7b9c733e36987d4e",
-     "bytes": 438272,
+     "sha256": "c7793e1a5ea4c9aa4129aa2a6cdbd1765ff7bd524369a00524e5fa71ff7fdd98",
+     "bytes": 524288,
      "items": 392
     },
     {
@@ -1009,8 +1009,8 @@
      "label": "北京·03安装第二册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g05.db",
-     "sha256": "e1bf5861f41d8fbef0678fd2bb3d87e3af4f766bfa54618af121fc52755d0356",
-     "bytes": 462848,
+     "sha256": "9c6da66846257f52b28e8432d81df448ea778c92444675a6384e1789968ed301",
+     "bytes": 561152,
      "items": 608
     },
     {
@@ -1019,8 +1019,8 @@
      "label": "北京·03安装第五册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g06.db",
-     "sha256": "f9d7326031b5929af9b8ab305c20389d9a9a2bb9c2f932ffdd2d03064bb50dfc",
-     "bytes": 1265664,
+     "sha256": "ab8990b2cf1a18e13b210c34e26a0c63527276851fc5066e77ada14ffc258725",
+     "bytes": 1536000,
      "items": 1066
     },
     {
@@ -1029,8 +1029,8 @@
      "label": "北京·03安装第四册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g07.db",
-     "sha256": "14a56812c557c7fec97a8a907278bb5cd5b8ed0b507bfbdd353456355758fa0f",
-     "bytes": 225280,
+     "sha256": "54635ebe8a4144a56cec219f9b7b7f5c74c299f11b84982aa29e33c85d894240",
+     "bytes": 307200,
      "items": 186
     },
     {
@@ -1039,8 +1039,8 @@
      "label": "北京·04市政第一册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g08.db",
-     "sha256": "c44554d23c83123a42fe34d6311ec8ce0d7f9cef807b45b01411e89b77514b0d",
-     "bytes": 184320,
+     "sha256": "2e40e8507b4944c9ee792f02712f41608701bc1598bf313bce54262b658c0477",
+     "bytes": 278528,
      "items": 219
     },
     {
@@ -1049,8 +1049,8 @@
      "label": "北京·04市政第三册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g09.db",
-     "sha256": "1458f91bc4df5809b61e48bba7459a2827a7384562b023d4639710807cf13c12",
-     "bytes": 184320,
+     "sha256": "8b94f9cd67881e6282d47ca2cfc193e1f67a667db0d1bf1d7ef8733fef19696e",
+     "bytes": 253952,
      "items": 154
     },
     {
@@ -1059,8 +1059,8 @@
      "label": "北京·04市政第二册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g10.db",
-     "sha256": "47dc4546b0db0e74fb36c7a15d7a8c289c5693b120f4219a0fe4be64eafc88f9",
-     "bytes": 90112,
+     "sha256": "1087ad7c02079287d59aae682b02fc834af078f82d88f668d7674059d921cf4e",
+     "bytes": 147456,
      "items": 89
     },
     {
@@ -1069,8 +1069,8 @@
      "label": "北京·04市政第五册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g11.db",
-     "sha256": "dcba1df38c9f681b15d04f507aeeec71104f27361a81ae2b66384bd5b48f7c70",
-     "bytes": 131072,
+     "sha256": "f64f0b5eb12f2b63f2e30057b829bf6b574763ec26e1d581dca46c8f0c515f70",
+     "bytes": 192512,
      "items": 134
     },
     {
@@ -1079,8 +1079,8 @@
      "label": "北京·04市政第四册上概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g12.db",
-     "sha256": "96b427d10e43fd0f879c7433698819200ec2b4b8d99bb5cb2848be56464adab5",
-     "bytes": 1626112,
+     "sha256": "e1cd69fdbd5ba49c48aaaeb438827a841ea97d648f6e33f351d5f26062a8c47f",
+     "bytes": 1720320,
      "items": 995
     },
     {
@@ -1089,8 +1089,8 @@
      "label": "北京·04市政第四册下概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g13.db",
-     "sha256": "570cffb34cec36a9deb2bfdf12c13b377cad248204758724cc963b0a47189c9e",
-     "bytes": 1388544,
+     "sha256": "d9be1927f2e87a83eb7cffe2f51c9ad4d7f94e9d84485b4720e882826b4ba598",
+     "bytes": 1466368,
      "items": 842
     },
     {
@@ -1099,8 +1099,8 @@
      "label": "北京·05园林绿化概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g14.db",
-     "sha256": "71e6002ef92dc2a5ed997b0035da6dfce209bfc439085807de7b82b289479b3d",
-     "bytes": 487424,
+     "sha256": "a7a993cdbd9bc4308c7d3ff6346c24b53947d7d42dd93da293cbebb9370158fc",
+     "bytes": 671744,
      "items": 832
     },
     {
@@ -1109,8 +1109,8 @@
      "label": "北京·06构筑物概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g15.db",
-     "sha256": "214aa14bf31f9aad4d854c571aad17b8a515847c820a8473cbec6f636369b331",
-     "bytes": 1511424,
+     "sha256": "79fcc4cfc36ce6fa363b6091a1ea833ffd0b79016b74242ba4f9005a29c13c4d",
+     "bytes": 1585152,
      "items": 588
     },
     {
@@ -1119,8 +1119,8 @@
      "label": "北京·07轨道交通第一册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g16.db",
-     "sha256": "5d035d91a1b00b265d3cadfb25894266ba41fc0c1d9677ef9ec9dbf4566e3afd",
-     "bytes": 446464,
+     "sha256": "f7ebd2a8242025a7c0ff960f606c576fff49fb7c9d1041f72bd370fec943bbdc",
+     "bytes": 593920,
      "items": 512
     },
     {
@@ -1129,8 +1129,8 @@
      "label": "北京·07轨道交通第七册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g17.db",
-     "sha256": "f4086824b2f83361bb3cebe668ef9881757f1aa7f291bb3db8a5f6c470b6cdf3",
-     "bytes": 196608,
+     "sha256": "00b2b2aaa56b552e02c7152e034bb122a3905db621300f769975cdfa2789f958",
+     "bytes": 266240,
      "items": 132
     },
     {
@@ -1139,8 +1139,8 @@
      "label": "北京·07轨道交通第三册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g18.db",
-     "sha256": "e1b0698d1883ca3762a0ab82a206466f88321d28eff440e9d4cdf4a3182bbe27",
-     "bytes": 274432,
+     "sha256": "ac7ccfd84afa303214565cc91ff6aede20672ab1fce71eb018fab0f3cf16fdf1",
+     "bytes": 376832,
      "items": 325
     },
     {
@@ -1149,8 +1149,8 @@
      "label": "北京·07轨道交通第二册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g19.db",
-     "sha256": "6df5be4f495cafe893aebfacd143ee70359ec48a7a8e556f6f09cdd424818f8b",
-     "bytes": 262144,
+     "sha256": "65f178cf77509ad22264e7f43d9a8d9e9d81342ddebbbf47d665bb6460b97da1",
+     "bytes": 339968,
      "items": 257
     },
     {
@@ -1159,8 +1159,8 @@
      "label": "北京·07轨道交通第五册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g20.db",
-     "sha256": "ecc7b213dcac629c5d59c98a0d8a4efc6fffa16d058df57f9af1407133a9e8d4",
-     "bytes": 409600,
+     "sha256": "b5463ffefaee8867fd16ce8ad2ea0f075b839ae7eb86a1876f9592f9514bdfb7",
+     "bytes": 503808,
      "items": 414
     },
     {
@@ -1169,8 +1169,8 @@
      "label": "北京·07轨道交通第六册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g21.db",
-     "sha256": "33ca564fceb56c3c87f9c71ed6852712bbd676d3fa906f9dcddd7d1dfaf806b8",
-     "bytes": 212992,
+     "sha256": "98dcc037ba87b3ceed01b9db88f71579b1a27f1d9a4f44dc82fa6fdab1ec2a75",
+     "bytes": 307200,
      "items": 296
     },
     {
@@ -1179,8 +1179,8 @@
      "label": "北京·07轨道交通第四册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g22.db",
-     "sha256": "5577c71f16637ec7e4340849300c5a382adf5204740d106e3c990e605b784fdc",
-     "bytes": 225280,
+     "sha256": "58c6fd3e76c43f7b8bb96dfc88eac2c874149894b4b20aafb0da5ae4c82c41a7",
+     "bytes": 303104,
      "items": 204
     }
    ]
