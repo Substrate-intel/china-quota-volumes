@@ -966,7 +966,7 @@
     {
      "key": "bj25g01",
      "kind": "quota",
-     "label": "北京·01房建",
+     "label": "北京·01房建概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g01.db",
      "sha256": "13bb706c7b106f524e98b163a59d3365e42ccd0760518821ca74fd8af62771fd",
@@ -976,7 +976,7 @@
     {
      "key": "bj25g02",
      "kind": "quota",
-     "label": "北京·02仿古",
+     "label": "北京·02仿古概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g02.db",
      "sha256": "5d5e02d2519681baa3ff0cfb9b207a488881e6cec45e1ab03ffcb18e652ee9bb",
@@ -986,7 +986,7 @@
     {
      "key": "bj25g03",
      "kind": "quota",
-     "label": "北京·03安装第一册",
+     "label": "北京·03安装第一册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g03.db",
      "sha256": "156a3b0bcbfa9403ad2e5440b1aa77664676d2e46636b1965bf441222c2bdfe2",
@@ -996,7 +996,7 @@
     {
      "key": "bj25g04",
      "kind": "quota",
-     "label": "北京·03安装第三册",
+     "label": "北京·03安装第三册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g04.db",
      "sha256": "12d2bf9a8c3b5c975ff352502597171a3ffbf1ee7b78337b7b9c733e36987d4e",
@@ -1006,7 +1006,7 @@
     {
      "key": "bj25g05",
      "kind": "quota",
-     "label": "北京·03安装第二册",
+     "label": "北京·03安装第二册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g05.db",
      "sha256": "e1bf5861f41d8fbef0678fd2bb3d87e3af4f766bfa54618af121fc52755d0356",
@@ -1016,7 +1016,7 @@
     {
      "key": "bj25g06",
      "kind": "quota",
-     "label": "北京·03安装第五册",
+     "label": "北京·03安装第五册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g06.db",
      "sha256": "f9d7326031b5929af9b8ab305c20389d9a9a2bb9c2f932ffdd2d03064bb50dfc",
@@ -1026,7 +1026,7 @@
     {
      "key": "bj25g07",
      "kind": "quota",
-     "label": "北京·03安装第四册",
+     "label": "北京·03安装第四册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g07.db",
      "sha256": "14a56812c557c7fec97a8a907278bb5cd5b8ed0b507bfbdd353456355758fa0f",
@@ -1036,7 +1036,7 @@
     {
      "key": "bj25g08",
      "kind": "quota",
-     "label": "北京·04市政第一册",
+     "label": "北京·04市政第一册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g08.db",
      "sha256": "c44554d23c83123a42fe34d6311ec8ce0d7f9cef807b45b01411e89b77514b0d",
@@ -1046,7 +1046,7 @@
     {
      "key": "bj25g09",
      "kind": "quota",
-     "label": "北京·04市政第三册",
+     "label": "北京·04市政第三册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g09.db",
      "sha256": "1458f91bc4df5809b61e48bba7459a2827a7384562b023d4639710807cf13c12",
@@ -1056,7 +1056,7 @@
     {
      "key": "bj25g10",
      "kind": "quota",
-     "label": "北京·04市政第二册",
+     "label": "北京·04市政第二册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g10.db",
      "sha256": "47dc4546b0db0e74fb36c7a15d7a8c289c5693b120f4219a0fe4be64eafc88f9",
@@ -1066,7 +1066,7 @@
     {
      "key": "bj25g11",
      "kind": "quota",
-     "label": "北京·04市政第五册",
+     "label": "北京·04市政第五册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g11.db",
      "sha256": "dcba1df38c9f681b15d04f507aeeec71104f27361a81ae2b66384bd5b48f7c70",
@@ -1076,7 +1076,7 @@
     {
      "key": "bj25g12",
      "kind": "quota",
-     "label": "北京·04市政第四册上",
+     "label": "北京·04市政第四册上概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g12.db",
      "sha256": "96b427d10e43fd0f879c7433698819200ec2b4b8d99bb5cb2848be56464adab5",
@@ -1086,7 +1086,7 @@
     {
      "key": "bj25g13",
      "kind": "quota",
-     "label": "北京·04市政第四册下",
+     "label": "北京·04市政第四册下概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g13.db",
      "sha256": "570cffb34cec36a9deb2bfdf12c13b377cad248204758724cc963b0a47189c9e",
@@ -1096,7 +1096,7 @@
     {
      "key": "bj25g14",
      "kind": "quota",
-     "label": "北京·05园林绿化",
+     "label": "北京·05园林绿化概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g14.db",
      "sha256": "71e6002ef92dc2a5ed997b0035da6dfce209bfc439085807de7b82b289479b3d",
@@ -1106,7 +1106,7 @@
     {
      "key": "bj25g15",
      "kind": "quota",
-     "label": "北京·06构筑物",
+     "label": "北京·06构筑物概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g15.db",
      "sha256": "214aa14bf31f9aad4d854c571aad17b8a515847c820a8473cbec6f636369b331",
@@ -1116,7 +1116,7 @@
     {
      "key": "bj25g16",
      "kind": "quota",
-     "label": "北京·07轨道交通第一册",
+     "label": "北京·07轨道交通第一册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g16.db",
      "sha256": "5d035d91a1b00b265d3cadfb25894266ba41fc0c1d9677ef9ec9dbf4566e3afd",
@@ -1126,7 +1126,7 @@
     {
      "key": "bj25g17",
      "kind": "quota",
-     "label": "北京·07轨道交通第七册",
+     "label": "北京·07轨道交通第七册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g17.db",
      "sha256": "f4086824b2f83361bb3cebe668ef9881757f1aa7f291bb3db8a5f6c470b6cdf3",
@@ -1136,7 +1136,7 @@
     {
      "key": "bj25g18",
      "kind": "quota",
-     "label": "北京·07轨道交通第三册",
+     "label": "北京·07轨道交通第三册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g18.db",
      "sha256": "e1b0698d1883ca3762a0ab82a206466f88321d28eff440e9d4cdf4a3182bbe27",
@@ -1146,7 +1146,7 @@
     {
      "key": "bj25g19",
      "kind": "quota",
-     "label": "北京·07轨道交通第二册",
+     "label": "北京·07轨道交通第二册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g19.db",
      "sha256": "6df5be4f495cafe893aebfacd143ee70359ec48a7a8e556f6f09cdd424818f8b",
@@ -1156,7 +1156,7 @@
     {
      "key": "bj25g20",
      "kind": "quota",
-     "label": "北京·07轨道交通第五册",
+     "label": "北京·07轨道交通第五册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g20.db",
      "sha256": "ecc7b213dcac629c5d59c98a0d8a4efc6fffa16d058df57f9af1407133a9e8d4",
@@ -1166,7 +1166,7 @@
     {
      "key": "bj25g21",
      "kind": "quota",
-     "label": "北京·07轨道交通第六册",
+     "label": "北京·07轨道交通第六册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g21.db",
      "sha256": "33ca564fceb56c3c87f9c71ed6852712bbd676d3fa906f9dcddd7d1dfaf806b8",
@@ -1176,7 +1176,7 @@
     {
      "key": "bj25g22",
      "kind": "quota",
-     "label": "北京·07轨道交通第四册",
+     "label": "北京·07轨道交通第四册概算消耗量标准",
      "province": "北京",
      "db": "beijing-2021/quota-extract-bj25/db_pdf/bj25g22.db",
      "sha256": "5577c71f16637ec7e4340849300c5a382adf5204740d106e3c990e605b784fdc",
