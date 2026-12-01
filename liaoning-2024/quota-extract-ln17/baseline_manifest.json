@@ -1,0 +1,31 @@
+{
+ "artifacts": {
+  "out/ln17_fj_items.json": "afeb1b068be19fccc799457a414d8445f9954e60a84dd24c4d1617ee24701245",
+  "out/ln17_fj_quota.db": "65b4e5fb76e1f3a6cc3d1b7603d1ed838a87fcac97f63d4aae7de95dee6ab688",
+  "out/ln17_registry.json": "949837f11c5cea109476abd3e4ba4fcdcd90ac39931f93a52edd0b0d9a6b6391",
+  "out/ln17_recon.json": "031670d85734a684e3b35b10270f7886d523e1503bc0ffe0ae46bd27f9b40d34",
+  "web/index.html": "73cdbbb165666c2d043a1405b3614393ae73eed796da28661aa05bd570d525b1",
+  "out/gate_issues.json": "b9e2e4fcba03394a52e8a5c4590f3e5b1f7f3f5356a326600f830a875e7d2031"
+ },
+ "sources": {
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773887914787084.pdf": "31761b6094edfa48e617ad125014fe2e68346bb020ebba674019bd4bd9c31fbd",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773886927924531.pdf": "a481cd28462576452a4bd6587e6c6b34a8983fbe9fd3b4b06413d0ce73bc2a02",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773888253165555.pdf": "c14e886cd0f287208255abff243c570a2e6d589efb5524e74a3d806287b83071",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773888730751482.pdf": "1fc7706aff426ec76544b87e436759849fe75adc78f47762159216f6e2b64772",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773890038746426.pdf": "795305cbb1d46704e4860795ed8069b869ff59f072d8af6275192342801cf06f",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773888612066081.pdf": "acb682e2c26bb33b06e45af6e5a4825d21eac258abe794f9c473abca46169d40",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773886969055469.pdf": "8f2c0d8111fb96e5b78d3fbab1ac5c6efa017f81b4f73f61dbbfb45f108530ce",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773888289787857.pdf": "a23751fad265f4fb7964e464d9e0b4457aa2b4fc093f9d8caee4e17623f6be00",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773888323538460.pdf": "c4dd7d34e7ba9d59be09500cda9f7037c0bec971e6aefe22b151cade7bfc73be",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773887007636169.pdf": "42f8082dec3d425df3fa3cbb9b5033393d7ab80bbcb52168977f4229b06b408d",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773887056799522.pdf": "6762007617b5d22a57d77a0d06d3496dd73500dd1755e4a3c490029354127199",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773888359628035.pdf": "9c76c0303207016d136149c5be07409c98751f4f93bd90c91286ea8c8f12720d",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773887148182659.pdf": "e1b268a07671d559c0aa1aee8d47ee426e93b637c3a50266c4cc6387e2e6c937",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773888402695928.pdf": "293dd6165e12b148d7d90db5ab218ff784b19619085be18feb89aab5ddd62e41",
+  "C:/Users/Administrator/WorkBuddy/sp\\_ln17/pdf/1773888477642110.pdf": "cdec702d3334ce3a13c781804254023758ae018baaeabc5654919d94736f34d4"
+ },
+ "counts": {
+  "items": 3795,
+  "details": 35367
+ }
+}

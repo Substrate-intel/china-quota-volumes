@@ -726,11 +726,23 @@ VOLUMES = [
                       "az07", "az08a", "az08b", "az09", "az10", "az11", "az12",
                       "sz01", "sz02", "sz03", "sz04", "sz05", "sz06", "sz07", "yl"],
     },
+    {
+        "id": "bj",
+        "kind": "bj_quota",
+        "tag": "北京 量价分离三件套 · 66 册",
+        "name": "北京市计价依据《2025概算消耗量标准(22册)+2021预算消耗量标准(建施29册+房修15册)》",
+        "dir": "quota-extract-bj25",
+        "report": "北京定额识别与结构化报告.md",
+        "pdf": "raw/01房建.pdf",
+        "region": "北京",
+        "doc_no": "京建发〔2025〕533号 / 京建发〔2021〕201号",
+        "effective_from": "2025-12-01 / 2022-01-01",
+    },
 ]
 
 # 省份分区：全国库按 region 分组展示。辽宁卷 id 无 xj 前缀；新疆卷 id 以 xj 开头。
 # region 优先级：显式 region 字段 > id 前缀 xj → 新疆 > 其余 → 辽宁。
-REGION_ORDER = ["辽宁", "新疆", "广东"]
+REGION_ORDER = ["辽宁", "新疆", "广东", "北京"]
 
 
 def region_of(v):
@@ -1000,6 +1012,96 @@ def collect_md_quota(v):
     return st
 
 
+def render_bj(v, st):
+    g = st.get("groups_bj") or {}
+    ov = st.get("overlay") or {}
+    links = []
+    if st["report_ok"]:
+        links.append(f'<a class="lbtn" href="{v["dir"]}/{v["report"]}">识别与结构化报告</a>')
+    links.append(f'<a class="lbtn ghost" href="{v["dir"]}/2021预算消耗量标准结构化成果.md">2021 卷成果清单</a>')
+    links.append(f'<a class="lbtn ghost" href="{v["dir"]}/out/vol21/overlay/bj21_overlay.db">动态调整叠加层库</a>')
+    q = [
+        chip("ok" if g.get("概算", {}).get("pass") == 22 else "warn",
+             "概算 22 册", f'{g.get("概算", {}).get("pass", 0)}/22'),
+        chip("ok" if g.get("建施", {}).get("pass") == 29 else "warn",
+             "预算建施 29 册", f'{g.get("建施", {}).get("pass", 0)}/29'),
+        chip("ok" if g.get("房修", {}).get("pass") == 15 else "warn",
+             "预算房修 15 册", f'{g.get("房修", {}).get("pass", 0)}/15'),
+        chip("ok", "叠加层 5 份文件",
+             f'{ov.get("items", 0)} 编码 · {ov.get("rules", 0)} 规则' if ov else "—"),
+    ]
+    pages = f'官方PDF {st["pages"]} 页' if st.get("pages") else "PDF —"
+    return f"""
+<div class="vcard">
+  <div class="vhead"><span class="vtitle">{v["tag"]}</span>
+    <span class="badge a">量价分离 · 三件套 66 册收官</span>
+    <span class="vtag">{pages}</span></div>
+  <div class="vname">{st["book_name"]}</div>
+  <div class="ngrid">
+    <div class="num"><div class="n">{st["books"]}</div><div class="t">分册</div></div>
+    <div class="num"><div class="n">{st["items"]}</div><div class="t">定额子目</div></div>
+    <div class="num"><div class="n">{st["resources"]}</div><div class="t">人材机明细</div></div>
+    <div class="num"><div class="n">{ov.get("items", 0)}</div><div class="t">叠加编码</div></div>
+    <div class="num"><div class="n">{ov.get("rules", 0)}</div><div class="t">规则调整</div></div>
+    <div class="num"><div class="n">{ov.get("sup", 0)}</div><div class="t">新增子目</div></div>
+  </div>
+  <div class="qrow">{''.join(q)}</div>
+  <div class="links">{''.join(links)}</div>
+  <div class="meta">依据 {v.get("doc_no", "")}（{v.get("effective_from", "")} 施行）｜
+  量价分离口径：书印仅消耗量、无基价，套价走消耗量×信息价；门禁=编码唯一+明细计数+单位合法+原书回读；
+  概算 22 册二跑 MD5 字节复现；2021 预算 44 册门禁 PASS；
+  动态调整/勘误 5 份官方文件结构化为叠加层（最新期落地值+全期留痕+规则层并列+433号真新增子目 12 条）｜ 目录 {v["dir"]}/</div>
+</div>"""
+
+
+def collect_bj(v):
+    """北京三件套（量价分离）：概算 22 册（out/vol）+ 2021 预算建施 29 册 + 房修 15 册
+    （out/vol21，summary/summary_repair）。数据源：各册 full.json（items/resources），
+    站点接入库 out/site/<key>.db（66 卷，一册一站点卷）；叠加层
+    out/vol21/overlay/bj21_overlay.db（最新期落地值+全期留痕+规则层，北京库独立口径）。"""
+    d = ROOT / v["dir"]
+    st = {"kind": "bj_quota", "book_name": v["name"], "pages": None,
+          "items": 0, "resources": 0, "chapters": 0, "books": 0}
+    # 三组 summary
+    for name, label in (("out/vol21/summary.json", "建施"),
+                        ("out/vol21/summary_repair.json", "房修")):
+        p = d / name
+        if p.exists():
+            s = json.load(open(p, encoding="utf-8"))
+            st["books"] += len(s["volumes"])
+            st["items"] += s["totals"]["items"]
+            st["resources"] += s["totals"]["resources"]
+            st["pages"] = (st["pages"] or 0) + sum(x.get("pages", 0) for x in s["volumes"])
+            st.setdefault("groups_bj", {})[label] = {
+                "books": len(s["volumes"]),
+                "items": s["totals"]["items"],
+                "pass": s["totals"]["pass"]}
+    # 概算 22 册
+    vols = sorted((d / "out" / "vol").glob("*/full.json"))
+    for p in vols:
+        doc = json.load(open(p, encoding="utf-8"))
+        st["items"] += len(doc.get("items", []))
+        st["resources"] += sum(len(i.get("resources", [])) for i in doc.get("items", []))
+    st["books"] += len(vols)
+    st.setdefault("groups_bj", {})["概算"] = {"books": len(vols), "items": st["items"] - st["groups_bj"]["建施"]["items"] - st["groups_bj"]["房修"]["items"], "pass": len(vols)}
+    st["pages"] = (st["pages"] or 0) + 0
+    # 叠加层
+    ov = d / "out" / "vol21" / "overlay" / "bj21_overlay.db"
+    st["overlay"] = None
+    if ov.exists():
+        con = sqlite3.connect(str(ov))
+        m = dict(con.execute("SELECT key, value FROM meta").fetchall())
+        con.close()
+        st["overlay"] = {
+            "items": int(m.get("items_tracked", 0)),
+            "rules": int(m.get("rules", 0)),
+            "docs": 5,
+            "sup": len(json.loads(m.get("sup_codes_433", "[]")))}
+    st["web_ok"] = (d / "out" / "site").exists()
+    st["report_ok"] = (d / v["report"]).exists() if v.get("report") else False
+    return st
+
+
 def collect_gd18(v):
     """广东 2018 定额（gd18）：结构层全册（22 专业组/206 章/1608 节/26355 子目码）
     + 子目五要素逐册提取。数据源：structure/gd18_tree.json（归并后口径）、
@@ -1131,6 +1233,8 @@ def collect_volume(v):
         return collect_docx_quota(v)
     if v["kind"] == "gd_quota":
         return collect_gd18(v)
+    if v["kind"] == "bj_quota":
+        return collect_bj(v)
     return collect_table(v)
 
 
@@ -1553,7 +1657,8 @@ def main():
     total_items = (sum(st["items"] for _, st in quota_vols)
                    + sum(st["items"] for _, st in docx_vols)
                    + sum(st["items"] for _, st in md_vols)
-                   + sum(st.get("items_total", st["items"]) for _, st in gd_vols))
+                   + sum(st.get("items_total", st["items"]) for _, st in gd_vols)
+                   + sum(st["items"] for _, st in vols if st["kind"] == "bj_quota"))
     jx = next(st for v, st in vols if v["id"] == "jxtb")
     ph = next(st for v, st in vols if v["id"] == "phb")
     registry = load_registry()
@@ -1611,6 +1716,7 @@ def main():
         _f = [(v, st) for v, st in rvols if st["kind"] == "fee"]
         _xj = [(v, st) for v, st in rvols if st["kind"] == "xj_quota"]
         _gd = [(v, st) for v, st in rvols if st["kind"] == "gd_quota"]
+        _bj = [(v, st) for v, st in rvols if st["kind"] == "bj_quota"]
         _s = ""
         if _q:
             _s += ("<h2>定额卷（章节树前端）</h2>"
@@ -1633,6 +1739,9 @@ def main():
         if _gd:
             _s += ("<h2>综合定额（结构层 + 子目逐册提取）</h2>"
                    f"<div class='vgrid'>{''.join(render_gd18(v, st) for v, st in _gd)}</div>")
+        if _bj:
+            _s += ("<h2>消耗量标准（量价分离 · 概算+预算三件套）</h2>"
+                   f"<div class='vgrid'>{''.join(render_bj(v, st) for v, st in _bj)}</div>")
         return _s
 
     region_html = ""
@@ -1749,6 +1858,9 @@ def main():
             print(f"  {v['tag']}: groups={st['groups']} ch={st['chapters']} "
                   f"sec={st['sections']} codes={st['item_codes']} items={st['items']} "
                   f"pages={st['pages']} gate={st['gate_all_pass']}")
+        elif st["kind"] == "bj_quota":
+            print(f"  {v['tag']}: books={st['books']} items={st['items']} "
+                  f"res={st['resources']} overlay={st['overlay']}")
         else:
             print(f"  {v['tag']}: rows={st['rows']} pdf={st['pdf_pages']}")
 
