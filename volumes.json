@@ -186,16 +186,6 @@
      "items": 673
     },
     {
-     "key": "sd25",
-     "kind": "quota",
-     "label": "山东省建设工程计价依据《建筑工程消耗量定额》上册(2025)·第1-10章（量价分离）",
-     "province": "辽宁",
-     "db": "liaoning-2024/quota-extract-sd25/db_pdf/sd25_quota.db",
-     "sha256": "25d517d673180512e5362e8c4ddd4fb3a98e2f67a7a3d24850f46234c198d2c1",
-     "bytes": 958464,
-     "items": 1198
-    },
-    {
      "key": "sz01",
      "kind": "quota",
      "label": "市政工程定额·土石方工程",
@@ -1202,6 +1192,22 @@
      "sha256": "a8dbaa221d52eb5ea29894d6bdfcdb629e1542dbb3bdd08ad0eb87a1c58aa5c9",
      "bytes": 307200,
      "items": 204
+    }
+   ]
+  },
+  {
+   "dir": "shandong-2025",
+   "province": "山东",
+   "volumes": [
+    {
+     "key": "sd25",
+     "kind": "quota",
+     "label": "山东省建设工程计价依据《建筑工程消耗量定额》上册(2025)·第1-10章（量价分离）",
+     "province": "山东",
+     "db": "shandong-2025/quota-extract-sd25/db_pdf/sd25_quota.db",
+     "sha256": "25d517d673180512e5362e8c4ddd4fb3a98e2f67a7a3d24850f46234c198d2c1",
+     "bytes": 958464,
+     "items": 1198
     }
    ]
   }
