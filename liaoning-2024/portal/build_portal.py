@@ -87,6 +87,23 @@ def notice_meta(v):
 
 VOLUMES = [
     {
+        "id": "sd25",
+        "kind": "docx_quota",
+        "tag": "山东卷·建筑上册（2025）",
+        "name": "山东省建设工程计价依据《建筑工程消耗量定额》上册(2025)·第1-10章",
+        "dir": "quota-extract-sd25",
+        "sub": "out",
+        "db": "sd25_quota.db",
+        "web": "web/index.html",
+        "manifest": "baseline_manifest.json",
+        "report": "交付报告.md",
+        "pdf": "input/jz_up.pdf",
+        "official_id": "鲁建标字〔2025〕7号",
+        "source_sha12": "a4090225f11d",
+        "pipeline": "PDF 保真层(md+页锚)→量价分离子目解析→目录层/条文层→H1-H6(量价分离口径)+P1 原版取证→九门门控→22 项渲染冒烟",
+        "region": "山东",
+    },
+    {
         "id": "fj",
         "kind": "quota",
         "tag": "房建装饰卷",
@@ -754,7 +771,7 @@ VOLUMES = [
 
 # 省份分区：全国库按 region 分组展示。辽宁卷 id 无 xj 前缀；新疆卷 id 以 xj 开头。
 # region 优先级：显式 region 字段 > id 前缀 xj → 新疆 > 其余 → 辽宁。
-REGION_ORDER = ["辽宁", "新疆", "广东", "北京"]
+REGION_ORDER = ["辽宁", "新疆", "广东", "北京", "山东"]
 
 
 def region_of(v):
@@ -1493,7 +1510,7 @@ def render_docx_quota(v, st):
   </div>
   <div class="qrow">{''.join(q)}</div>
   <div class="links">{''.join(links)}</div>
-  <div class="meta">库生成：{st["generated_at"]} ｜ 目录 {v["dir"]}/ ｜ 管线：docx 保真层→子目解析(列=子目/行=费用)→条文每条一记录→H1-H6 造价逻辑核验→P1 官方原版 PDF 取证→九门门控（docx-quota-extract skill）</div>
+  <div class="meta">库生成：{st["generated_at"] or "确定性构建（无时间戳）"} ｜ 目录 {v["dir"]}/ ｜ 管线：{v.get("pipeline", "docx 保真层→子目解析(列=子目/行=费用)→条文每条一记录→H1-H6 造价逻辑核验→P1 官方原版 PDF 取证→九门门控（docx-quota-extract skill）")}</div>
   {notice_meta(v)}
 </div>"""
 
