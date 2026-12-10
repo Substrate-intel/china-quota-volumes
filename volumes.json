@@ -1218,6 +1218,186 @@
      "sha256": "4ce98fc273f582baab9e8bfc921fedd26caef5cb57e5ed48005ce2ddbf04b6ca",
      "bytes": 1183744,
      "items": 1434
+    },
+    {
+     "key": "sdaz01",
+     "kind": "quota",
+     "label": "山东2025·安装一 机械设备安装（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz01/db_pdf/sdaz01_quota.db",
+     "sha256": "2c786c02601b4b474415ed0bb30b73ae423e9db43cb955a72322172bd186da4a",
+     "bytes": 1351680,
+     "items": 1418
+    },
+    {
+     "key": "sdaz02",
+     "kind": "quota",
+     "label": "山东2025·安装二 热力设备安装（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz02/db_pdf/sdaz02_quota.db",
+     "sha256": "99bd20742a614eeff9211757f3b575937ba59c24b23f1fdd409b4d0eae5cda8c",
+     "bytes": 1236992,
+     "items": 965
+    },
+    {
+     "key": "sdaz03",
+     "kind": "quota",
+     "label": "山东2025·安装三 静置设备与工艺金属结构（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz03/db_pdf/sdaz03_quota.db",
+     "sha256": "df99cb55162038409334111808b22692fb492fe3066aad754c82633054ce2ed6",
+     "bytes": 1978368,
+     "items": 2026
+    },
+    {
+     "key": "sdaz04",
+     "kind": "quota",
+     "label": "山东2025·安装四 电气设备安装（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz04/db_pdf/sdaz04_quota.db",
+     "sha256": "4a2db215c21aa3ec5d296cf8c83e69ae0b5d2b053bb693c1da9d37fb8773210a",
+     "bytes": 1867776,
+     "items": 2194
+    },
+    {
+     "key": "sdaz05",
+     "kind": "quota",
+     "label": "山东2025·安装五 建筑智能化（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz05/db_pdf/sdaz05_quota.db",
+     "sha256": "66273b798553b3842c2dc8e7d886942b172d1e55d257db5ea7279cab5f43834a",
+     "bytes": 647168,
+     "items": 1282
+    },
+    {
+     "key": "sdaz06",
+     "kind": "quota",
+     "label": "山东2025·安装六 自动化控制仪表（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz06/db_pdf/sdaz06_quota.db",
+     "sha256": "e3a88b886f76f15cec80f478a553222f0eb6536dcafcaa33c182cae7ab439911",
+     "bytes": 716800,
+     "items": 885
+    },
+    {
+     "key": "sdaz07",
+     "kind": "quota",
+     "label": "山东2025·安装七 通风空调（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz07/db_pdf/sdaz07_quota.db",
+     "sha256": "e5a11785d84b716a9e8001a05e42e09b7f8f97471c9234d309791279dc0677e4",
+     "bytes": 462848,
+     "items": 531
+    },
+    {
+     "key": "sdaz08",
+     "kind": "quota",
+     "label": "山东2025·安装八 工业管道（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz08/db_pdf/sdaz08_quota.db",
+     "sha256": "ca0149f22abdcd11ac3fac2d4ba3a0857c1131d8217f7a2a5e59afa85f3b86a0",
+     "bytes": 4145152,
+     "items": 4203
+    },
+    {
+     "key": "sdaz09",
+     "kind": "quota",
+     "label": "山东2025·安装九 消防（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz09/db_pdf/sdaz09_quota.db",
+     "sha256": "af4201c97971290c433ec1dcb90b473325869170a43846f9bcd04860849f9dec",
+     "bytes": 425984,
+     "items": 357
+    },
+    {
+     "key": "sdaz10",
+     "kind": "quota",
+     "label": "山东2025·安装十 给排水采暖燃气（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz10/db_pdf/sdaz10_quota.db",
+     "sha256": "d5caf2949ecc7abcf3af0bad75de36b1a33eda7073a82c4fce6d665e50f5c686",
+     "bytes": 1515520,
+     "items": 1494
+    },
+    {
+     "key": "sdaz11",
+     "kind": "quota",
+     "label": "山东2025·安装十一 通信设备及线路（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz11/db_pdf/sdaz11_quota.db",
+     "sha256": "7b9aa2a2eb2812fa85e95c7cb1cd2656d3e268a4a51897db318d6be52c7f8cca",
+     "bytes": 372736,
+     "items": 567
+    },
+    {
+     "key": "sdaz12",
+     "kind": "quota",
+     "label": "山东2025·安装十二 刷油防腐蚀绝热（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz12/db_pdf/sdaz12_quota.db",
+     "sha256": "e5b4a8bb97fdc555dc688e75bec047091c3d4d3ba3c66545590e6f978ec18d0d",
+     "bytes": 888832,
+     "items": 1810
+    },
+    {
+     "key": "sdaz13",
+     "kind": "quota",
+     "label": "山东2025·安装十三 其他及附属（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdaz13/db_pdf/sdaz13_quota.db",
+     "sha256": "4fc36c2afcb94911e00051e2337aebe1cc7a068b94139e40f63b42494f3cc4dc",
+     "bytes": 278528,
+     "items": 264
+    },
+    {
+     "key": "sdsz01",
+     "kind": "quota",
+     "label": "山东2025·市政一～四 通用／道路／桥涵／隧道（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdsz01/db_pdf/sdsz01_quota.db",
+     "sha256": "a146f4f63cd4dfd432bfd50c7c70781ff3d7393086aebc7171e86858ecf373b2",
+     "bytes": 1490944,
+     "items": 2348
+    },
+    {
+     "key": "sdsz02",
+     "kind": "quota",
+     "label": "山东2025·市政五～六 给水／排水（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdsz02/db_pdf/sdsz02_quota.db",
+     "sha256": "6676dcd5077a5f003c9528b00f829b4368df593e9520c599108a9b8390adfb5c",
+     "bytes": 1982464,
+     "items": 2424
+    },
+    {
+     "key": "sdsz03",
+     "kind": "quota",
+     "label": "山东2025·市政七 燃气与集中供热（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdsz03/db_pdf/sdsz03_quota.db",
+     "sha256": "95c974a450ac58bee7d666deafe756121871ade62475318ea4353339105b5ff2",
+     "bytes": 1441792,
+     "items": 1893
+    },
+    {
+     "key": "sdsz04",
+     "kind": "quota",
+     "label": "山东2025·市政八～十一 水处理／垃圾／路灯／管廊（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdsz04/db_pdf/sdsz04_quota.db",
+     "sha256": "cf891853a11879b8be7315ba8c561bb2dac415c5d954fde5e6fea7c665cf79fe",
+     "bytes": 1318912,
+     "items": 1617
+    },
+    {
+     "key": "sdyl01",
+     "kind": "quota",
+     "label": "山东2025·园林绿化（山东2025）（量价分离PDF全卷）",
+     "province": "山东",
+     "db": "shandong-2025/sdyl01/db_pdf/sdyl01_quota.db",
+     "sha256": "0698435bb1f6e51d320c35c8ed8c0120507fc72e7b71ebeb65699d08c9add7e7",
+     "bytes": 544768,
+     "items": 1045
     }
    ]
   }
