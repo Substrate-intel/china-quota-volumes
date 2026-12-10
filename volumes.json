@@ -1214,7 +1214,7 @@
      "kind": "quota",
      "label": "山东省建设工程计价依据《建筑工程消耗量定额》下册(2025)·第11-20章（量价分离）",
      "province": "山东",
-     "db": "shandong-2025/quota-extract-sd25b/db_pdf/_after.db",
+     "db": "shandong-2025/quota-extract-sd25b/db_pdf/sd25b_quota.db",
      "sha256": "4ce98fc273f582baab9e8bfc921fedd26caef5cb57e5ed48005ce2ddbf04b6ca",
      "bytes": 1183744,
      "items": 1434
