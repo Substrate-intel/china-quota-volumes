@@ -427,6 +427,71 @@ VOLUMES = [
         "region": "山东",
     },
     {
+        "id": "hnjz",
+        "kind": "docx_quota",
+        "tag": "湖南卷·建筑与装饰（2025）",
+        "name": "湖南省房屋建筑与装饰工程消耗量标准（2025）",
+        "dir": "quota-extract-hn25", "sub": "out/site", "db": "hnjz.db",
+        "web": "web/hnjz.html", "manifest": "out/site/manifest.json",
+        "cost": "hnjz_cost_check.json", "report": "湖南2025定额库落地对账清单_2026-12-14.md",
+        "pdf": "input/hn_jz_2025.pdf", "official_id": "湘建科函〔2025〕151号",
+        "source_sha12": "c2711a11e9ce",
+        "pipeline": "PDF文本层→四段费用/名称/明细+第五段单位层→说明层→H1/H2守恒→站点SQLite G1-G6→二跑md5一致",
+        "region": "湖南",
+    },
+    {
+        "id": "hnsz",
+        "kind": "docx_quota",
+        "tag": "湖南卷·市政（2025）",
+        "name": "湖南省市政工程消耗量标准（2025）",
+        "dir": "quota-extract-hn25", "sub": "out/site", "db": "hnsz.db",
+        "web": "web/hnsz.html", "manifest": "out/site/manifest.json",
+        "cost": "hnsz_cost_check.json", "report": "湖南2025定额库落地对账清单_2026-12-14.md",
+        "pdf": "input/hn_sz_2025.pdf", "official_id": "湘建科函〔2025〕151号",
+        "source_sha12": "54d623465755",
+        "pipeline": "PDF文本层→四段费用/名称/明细+第五段单位层→说明层→H1/H2守恒→站点SQLite G1-G6→二跑md5一致",
+        "region": "湖南",
+    },
+    {
+        "id": "hnyl",
+        "kind": "docx_quota",
+        "tag": "湖南卷·园林绿化（2025）",
+        "name": "湖南省园林绿化工程消耗量标准（2025）",
+        "dir": "quota-extract-hn25", "sub": "out/site", "db": "hnyl.db",
+        "web": "web/hnyl.html", "manifest": "out/site/manifest.json",
+        "cost": "hnyl_cost_check.json", "report": "湖南2025定额库落地对账清单_2026-12-14.md",
+        "pdf": "input/hn_yl_2025.pdf", "official_id": "湘建科函〔2025〕151号",
+        "source_sha12": "848be1a202a5",
+        "pipeline": "PDF文本层→四段费用/名称/明细+第五段单位层→说明层→H1/H2守恒→站点SQLite G1-G6→二跑md5一致",
+        "region": "湖南",
+    },
+    {
+        "id": "hnps",
+        "kind": "docx_quota",
+        "tag": "湖南卷·市政排水设施维护（2025）",
+        "name": "湖南省市政排水设施维护工程消耗量标准（2025）",
+        "dir": "quota-extract-hn25", "sub": "out/site", "db": "hnps.db",
+        "web": "web/hnps.html", "manifest": "out/site/manifest.json",
+        "cost": "hnps_cost_check.json", "report": "湖南2025定额库落地对账清单_2026-12-14.md",
+        "pdf": "input/hn_ps_2025.pdf", "official_id": "湘建科函〔2025〕151号",
+        "source_sha12": "594de8c1d59c",
+        "pipeline": "PDF文本层→四段费用/名称/明细+第五段单位层→说明层→H1/H2守恒→站点SQLite G1-G6→二跑md5一致",
+        "region": "湖南",
+    },
+    {
+        "id": "hnaz",
+        "kind": "docx_quota",
+        "tag": "湖南卷·安装六册合卷（2025）",
+        "name": "湖南省安装工程消耗量标准（2025）第一/二/四/六/七/八册",
+        "dir": "quota-extract-hn25", "sub": "out/site", "db": "hnaz.db",
+        "web": "web/hnaz.html", "manifest": "out/site/manifest.json",
+        "cost": "hnaz_cost_check.json", "report": "湖南2025定额库落地对账清单_2026-12-14.md",
+        "pdf": "input/hn_az/安装工程 第一册 机械设备安装工程.pdf", "official_id": "湘建科函〔2025〕151号",
+        "source_sha12": "d3c157c7b75c",
+        "pipeline": "PDF文本层六册→编码末位拆印修复→H2逐册定稿→五专业合卷→站点SQLite G1-G6（安装按册级章挂说明）",
+        "region": "湖南",
+    },
+    {
         "id": "fj",
         "kind": "quota",
         "tag": "房建装饰卷",
@@ -1094,7 +1159,7 @@ VOLUMES = [
 
 # 省份分区：全国库按 region 分组展示。辽宁卷 id 无 xj 前缀；新疆卷 id 以 xj 开头。
 # region 优先级：显式 region 字段 > id 前缀 xj → 新疆 > 其余 → 辽宁。
-REGION_ORDER = ["辽宁", "新疆", "广东", "北京", "山东"]
+REGION_ORDER = ["辽宁", "新疆", "广东", "北京", "山东", "湖南"]
 
 
 def region_of(v):
@@ -1220,7 +1285,7 @@ def collect_docx_quota(v):
     }
     con.close()
     try:
-        cc = json.load(open(d / "cost_check_report.json", encoding="utf-8"))
+        cc = json.load(open(d / v.get("cost", "cost_check_report.json"), encoding="utf-8"))
         cc2 = cc.get("summary", cc)
         st["h1"] = cc2["H1"]; st["p1"] = cc2["P1"]
         st["h2"] = cc2.get("H2"); st["h3"] = cc2.get("H3"); st["h4"] = cc2.get("H4")
@@ -2254,9 +2319,11 @@ def main():
             print(f"  {v['tag']}: items={st['items']} unit_null={st['unit_null']} "
                   f"h3_fail={st['h3_fail']} baseline={st['baseline_files']} pdf={st['pdf_pages']}")
         elif st["kind"] == "docx_quota":
+            _h1 = st["h1"] or {"pass": 0, "fail": 0}
+            _p1 = st["p1"] or {"pass": 0}
             print(f"  {v['tag']}: items={st['items']} desc={st['desc']} toc={st['toc']} "
-                  f"H1={st['h1']['pass']}/{st['h1']['pass']+st['h1']['fail']} "
-                  f"P1={st['p1']['pass']} baseline={st['baseline_files']} pdf={st['pdf_pages']}")
+                  f"H1={_h1['pass']}/{_h1['pass']+_h1['fail']} "
+                  f"P1={_p1['pass']} baseline={st['baseline_files']} pdf={st['pdf_pages']}")
         elif st["kind"] == "fee":
             print(f"  {v['tag']}: sections={st['sections']} items={st['items']} "
                   f"tables={st['tables']} programs={st['programs']} toc={st['toc']} "

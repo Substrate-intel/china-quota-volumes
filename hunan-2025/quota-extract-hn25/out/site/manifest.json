@@ -1,0 +1,72 @@
+{
+  "doc_no": "湘建科函〔2025〕151号",
+  "region": "湖南",
+  "schema": 1,
+  "totals": {
+    "desc": 299,
+    "detail": 154114,
+    "items": 16991
+  },
+  "volumes": [
+    {
+      "chapters": 21,
+      "db": "out/site/hnjz.db",
+      "desc": 43,
+      "detail": 14517,
+      "items": 2395,
+      "key": "hnjz",
+      "label": "湖南卷·建筑与装饰（2025）",
+      "sha256": "45c2e6181e25cb06dfc5ffb6ccb26d1e74652f751158c4078194354543435251",
+      "title": "湖南省房屋建筑与装饰工程消耗量标准（2025）",
+      "web": "web/hnjz.html"
+    },
+    {
+      "chapters": 11,
+      "db": "out/site/hnsz.db",
+      "desc": 85,
+      "detail": 37439,
+      "items": 4230,
+      "key": "hnsz",
+      "label": "湖南卷·市政（2025）",
+      "sha256": "2974396527e793b8c8978c45e29ceffce988354ee351bccdd69c0c72547c4071",
+      "title": "湖南省市政工程消耗量标准（2025）",
+      "web": "web/hnsz.html"
+    },
+    {
+      "chapters": 5,
+      "db": "out/site/hnyl.db",
+      "desc": 18,
+      "detail": 2794,
+      "items": 829,
+      "key": "hnyl",
+      "label": "湖南卷·园林绿化（2025）",
+      "sha256": "348a44ad578d22a262ffbd4547c6e8d7f81459d8c57cccbf6f2bec3655711c6b",
+      "title": "湖南省园林绿化工程消耗量标准（2025）",
+      "web": "web/hnyl.html"
+    },
+    {
+      "chapters": 9,
+      "db": "out/site/hnps.db",
+      "desc": 21,
+      "detail": 1351,
+      "items": 269,
+      "key": "hnps",
+      "label": "湖南卷·市政排水设施维护（2025）",
+      "sha256": "195518235d5bbecca7546954f29c5a72e8ce63b2aebedff1e940472ad5601214",
+      "title": "湖南省市政排水设施维护工程消耗量标准（2025）",
+      "web": "web/hnps.html"
+    },
+    {
+      "chapters": 6,
+      "db": "out/site/hnaz.db",
+      "desc": 132,
+      "detail": 98013,
+      "items": 9268,
+      "key": "hnaz",
+      "label": "湖南卷·安装六册合卷（2025）",
+      "sha256": "fe4f327389bae69e08c4fd62efe7e607a7f3020b077cdbc6fa713f69c1f0d528",
+      "title": "湖南省安装工程消耗量标准（2025）第一/二/四/六/七/八册",
+      "web": "web/hnaz.html"
+    }
+  ]
+}

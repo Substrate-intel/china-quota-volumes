@@ -1265,8 +1265,8 @@
      "label": "山东2025·安装五 建筑智能化（山东2025）（量价分离PDF全卷）",
      "province": "山东",
      "db": "shandong-2025/sdaz05/db_pdf/sdaz05_quota.db",
-     "sha256": "90b642cf88c90ed1d8028aa162dca683dcca6325e9019a532bdd4a4db2aabe5c",
-     "bytes": 647168,
+     "sha256": "1e41a5eb440d3c536649b88bba6829cfbfc4df300302ee466bb874fc2c4fe893",
+     "bytes": 643072,
      "items": 1282
     },
     {
@@ -1305,7 +1305,7 @@
      "label": "山东2025·安装九 消防（山东2025）（量价分离PDF全卷）",
      "province": "山东",
      "db": "shandong-2025/sdaz09/db_pdf/sdaz09_quota.db",
-     "sha256": "295a6da16947eb4dd1d71f9e292fc53cc44199d2299b17c3f01210eb693a380f",
+     "sha256": "d004d3f8304ae4ba5f108952a82ca057390c45c91d6ae3e175cd83b2247d58bf",
      "bytes": 425984,
      "items": 357
     },
@@ -1325,8 +1325,8 @@
      "label": "山东2025·安装十一 通信设备及线路（山东2025）（量价分离PDF全卷）",
      "province": "山东",
      "db": "shandong-2025/sdaz11/db_pdf/sdaz11_quota.db",
-     "sha256": "d4a046a16abe5d4d53622344d7ae6a98ce4ecb4b44c2d2da5ec662b507b72a13",
-     "bytes": 372736,
+     "sha256": "ea4e5402b5b687d6e6aa64faed8d10d55e3ebc2fc5364bbbd36947ff2395ec24",
+     "bytes": 376832,
      "items": 567
     },
     {
@@ -1355,7 +1355,7 @@
      "label": "山东2025·市政一～四 通用／道路／桥涵／隧道（山东2025）（量价分离PDF全卷）",
      "province": "山东",
      "db": "shandong-2025/sdsz01/db_pdf/sdsz01_quota.db",
-     "sha256": "9304f3bd56f77c27b5cabb7661f521a3aa68fc334fb730a5b432c4fd9d17ed67",
+     "sha256": "729469637470a51e8a2f06166392e5d9360b3d630c301753fa3a545620f69a76",
      "bytes": 1490944,
      "items": 2348
     },
@@ -1398,6 +1398,62 @@
      "sha256": "dcadc0b076f4fdfcc54570f268cc755cf471266079da83444ab805db909118d0",
      "bytes": 544768,
      "items": 1045
+    }
+   ]
+  },
+  {
+   "dir": "hunan-2025",
+   "province": "湖南",
+   "volumes": [
+    {
+     "key": "hnaz",
+     "kind": "quota",
+     "label": "湖南2025·安装工程消耗量标准（一/二/四/六/七/八册合卷）",
+     "province": "湖南",
+     "db": "hunan-2025/quota-extract-hn25/db_pdf/hnaz.db",
+     "sha256": "fe4f327389bae69e08c4fd62efe7e607a7f3020b077cdbc6fa713f69c1f0d528",
+     "bytes": 6524928,
+     "items": 9268
+    },
+    {
+     "key": "hnjz",
+     "kind": "quota",
+     "label": "湖南2025·房屋建筑与装饰消耗量标准（量价合一）",
+     "province": "湖南",
+     "db": "hunan-2025/quota-extract-hn25/db_pdf/hnjz.db",
+     "sha256": "45c2e6181e25cb06dfc5ffb6ccb26d1e74652f751158c4078194354543435251",
+     "bytes": 1187840,
+     "items": 2395
+    },
+    {
+     "key": "hnps",
+     "kind": "quota",
+     "label": "湖南2025·市政排水设施维护消耗量标准（量价合一）",
+     "province": "湖南",
+     "db": "hunan-2025/quota-extract-hn25/db_pdf/hnps.db",
+     "sha256": "195518235d5bbecca7546954f29c5a72e8ce63b2aebedff1e940472ad5601214",
+     "bytes": 167936,
+     "items": 269
+    },
+    {
+     "key": "hnsz",
+     "kind": "quota",
+     "label": "湖南2025·市政工程消耗量标准（量价合一）",
+     "province": "湖南",
+     "db": "hunan-2025/quota-extract-hn25/db_pdf/hnsz.db",
+     "sha256": "2974396527e793b8c8978c45e29ceffce988354ee351bccdd69c0c72547c4071",
+     "bytes": 2609152,
+     "items": 4230
+    },
+    {
+     "key": "hnyl",
+     "kind": "quota",
+     "label": "湖南2025·园林绿化消耗量标准（量价合一）",
+     "province": "湖南",
+     "db": "hunan-2025/quota-extract-hn25/db_pdf/hnyl.db",
+     "sha256": "348a44ad578d22a262ffbd4547c6e8d7f81459d8c57cccbf6f2bec3655711c6b",
+     "bytes": 311296,
+     "items": 829
     }
    ]
   }
