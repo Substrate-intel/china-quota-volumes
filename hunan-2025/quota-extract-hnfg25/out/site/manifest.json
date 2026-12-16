@@ -1,0 +1,24 @@
+{
+  "doc_no": "湖南省仿古建筑工程消耗量标准（基价表）2025",
+  "region": "湖南",
+  "schema": 1,
+  "totals": {
+    "desc": 247,
+    "detail": 7597,
+    "items": 1104
+  },
+  "volumes": [
+    {
+      "chapters": 10,
+      "db": "out/site/hnfg.db",
+      "desc": 247,
+      "detail": 7597,
+      "items": 1104,
+      "key": "hnfg",
+      "label": "湖南卷·仿古建筑工程（2025）",
+      "sha256": "75e08bd767e584cb2cec8ba236c20a7852fa01a246a7fc11bc8a428a6f0b84ab",
+      "title": "湖南省仿古建筑工程消耗量标准（基价表）2025",
+      "web": "web/hnfg.html"
+    }
+  ]
+}
