@@ -1454,6 +1454,16 @@
      "sha256": "348a44ad578d22a262ffbd4547c6e8d7f81459d8c57cccbf6f2bec3655711c6b",
      "bytes": 311296,
      "items": 829
+    },
+    {
+     "key": "hnfg",
+     "kind": "quota",
+     "label": "湖南2025·仿古建筑工程消耗量标准（基价表·量价合一）",
+     "province": "湖南",
+     "db": "hunan-2025/quota-extract-hnfg25/db_pdf/hnfg.db",
+     "sha256": "75e08bd767e584cb2cec8ba236c20a7852fa01a246a7fc11bc8a428a6f0b84ab",
+     "bytes": 675840,
+     "items": 1104
     }
    ]
   }
